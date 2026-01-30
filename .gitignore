@@ -1,0 +1,51 @@
+# compiled output
+/dist
+/node_modules
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests
+/coverage
+/.nyc_output
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.cproject
+.settings/
+*.launch
+*.sublime-project
+*.sublime-workspace
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/stylelint.json
+
+# Environment variables (nao commitar secrets)
+# .env.local.example SOBE no repo - e o template para quem for testar (copiar para .env.local)
+.env
+.env.test
+.env.production
+.env.local
+
+# NestJS
+.next
+.nuxt
+.cache
+
+# Docker
+.docker
